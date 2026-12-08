@@ -4,8 +4,8 @@
 
 ARG VALHALLA_VERSION=3.9.3
 ARG VALHALLA_COMMIT=5c7f918e61306521d79cc4496d40c19c5305fa4b
-# prime_server 0.13.1
-ARG PRIME_SERVER_COMMIT=0d41876997760e22396075aeb7873bffcffd8786
+# prime_server 0.13.2
+ARG PRIME_SERVER_COMMIT=bfdec8b7a023f18809b89f1c9d9c26b2e7685378
 # Parallelism for the Valhalla compile. Defaults to all cores (used by CI).
 # Override for memory-constrained local builds, e.g. --build-arg MAKE_JOBS=2,
 # since each heavy C++ translation unit can use ~1-2 GB and -j$(nproc) can OOM.
